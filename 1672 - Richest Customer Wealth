@@ -1,0 +1,14 @@
+class Solution:
+    def maximumWealth(self, accounts: List[List[int]]) -> int:
+
+        wealth = []
+
+        for customer in accounts:
+            total = 0
+
+            for money in customer:
+                total = total + money
+
+            wealth.append(total)
+
+        return max(wealth)
